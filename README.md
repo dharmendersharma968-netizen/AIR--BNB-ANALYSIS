@@ -20,6 +20,9 @@ Average Price is near $199
 Average price depends heavily on room type and location.
 Hotel rooms are coslier in the room category
 
+Dashboard Preview
+ChicagoAnanlysis.png , AirbnbNEWORLEANS.png
+
 How to open
 Download `.pbix` file and open in Power BI Desktop.  
 Explore insights & replicate the analysis.
